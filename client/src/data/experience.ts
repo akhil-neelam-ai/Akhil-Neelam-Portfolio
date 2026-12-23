@@ -29,7 +29,7 @@ export const experiences: Experience[] = [
   {
     id: 3,
     company: "Centre for Gender and Politics (CGAP)",
-    role: "Co-founder & Director",
+    role: "Cofounder and Head of Projects",
     period: "Jul 2021 - Mar 2025",
     location: "India",
     description:

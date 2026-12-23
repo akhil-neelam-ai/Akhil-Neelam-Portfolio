@@ -32,7 +32,7 @@ Today I'm pursuing product management and product marketing roles in tech where 
 ## Featured Work
 
 - AI-Powered Census Automation: Uniblox (InsurTech Startup), Pre-MBA Product Intern. Collaborated with engineers and data scientists to scope product features and analyze case data, shipping LLM fine-tuning that optimized the NLP pipeline for insurance workflow automation—reducing compute costs and improving processing efficiency.
-- Women Politicians Repository: CGAP x J.P. Morgan, Co-founder & Director. Defined product vision and executed partnership with J.P. Morgan to build a first-of-its-kind CMS platform serving as an online repository for aspiring women politicians in South Asia. Reached 10K+ users.
+- Women Politicians Repository: CGAP x J.P. Morgan, Cofounder and Head of Projects. Defined product vision and executed partnership with J.P. Morgan to build a first-of-its-kind CMS platform serving as an online repository for aspiring women politicians in South Asia. Reached 10K+ users.
 - WhatsApp Learning Bot: Central Square Foundation, Project Manager. Spearheaded product customization by collaborating with engineers and educators for a WhatsApp learning bot during COVID-19, maintaining learning continuity for 3M students.
 - AI-Based Learning Solution: Govt of Andhra Pradesh, Consultant. Orchestrated a pilot project with 3 tech vendors, 2 consulting firms, and 3 govt departments. Developed performance metrics and policy framework enabling scaling of AI-based personalized learning to 500 schools.
 
@@ -60,7 +60,7 @@ Today I'm pursuing product management and product marketing roles in tech where 
 
 - Volt AI (Product/ AI Automation, May 2026 - Present): Series A startup building an AI video intelligence platform for incident detection.
 - Uniblox (Pre-MBA Product Management, Apr 2025 - Jun 2025): InsurTech startup building an AI powered platform to automate group insurance enrollment and underwriting.
-- Centre for Gender and Politics (CGAP) (Co-founder & Director, Jul 2021 - Mar 2025): Co-founded South Asia's first-ever think tank exclusively focused on gender inclusion in politics, growing to 140+ members across 14 countries.
+- Centre for Gender and Politics (CGAP) (Cofounder and Head of Projects, Jul 2021 - Mar 2025): Co-founded South Asia's first-ever think tank exclusively focused on gender inclusion in politics, growing to 140+ members across 14 countries.
 - Central Square Foundation (Project Manager, Nov 2019 - Jun 2021): Product customization for a WhatsApp learning bot during COVID-19, maintaining continuity for 3M students
 - Government of Andhra Pradesh (Consultant, Project Management Unit, Sep 2017 - Oct 2019): Predictive ML based school dropout prediction and retention; product customization and rollout of AI based EdTech products across public schools
 

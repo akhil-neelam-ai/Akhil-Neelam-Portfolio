@@ -28,7 +28,7 @@ export const featuredProjects: FeaturedProject[] = [
     id: 2,
     title: "Women Politicians Repository",
     organization: "CGAP x J.P. Morgan",
-    role: "Co-founder & Director",
+    role: "Cofounder and Head of Projects",
     description:
       "Defined product vision and executed partnership with J.P. Morgan to build a first-of-its-kind CMS platform serving as an online repository for aspiring women politicians in South Asia. Reached 10K+ users.",
     tags: ["Product Strategy", "Partnerships", "Social Impact"],
